@@ -1,0 +1,31 @@
+{
+  "version": "1.0.0",
+  "updated": "2026-12-02",
+  "values": {
+    "rhComponents": "74",
+    "freebirdComponents": "200",
+    "pineappleUsers": "100K+",
+    "devTimeReduction": "30",
+    "renderOverheadReduction": "40",
+    "npsLift": "35",
+    "infraCostCut": "30",
+    "revenueLiftMonthly": "$400K/mo",
+    "engineersLed": "15+",
+    "publishedPackages": "11",
+    "npmDownloadsFloor": "12,700+",
+    "uiKitComponents": "84",
+    "uiKitPageBlocks": "10",
+    "uiKitStories": "93",
+    "uiKitMcpTools": "7",
+    "uiKitMcpResources": "4",
+    "uiKitVersion": "0.1.1"
+  },
+  "strings": {
+    "publishedPackagesLower": "eleven",
+    "publishedPackagesTitle": "Eleven",
+    "publishedPackagesWord": "eleven published npm packages",
+    "publishedPackagesTitleWord": "Eleven published npm packages",
+    "uiKitSentence": "84 components on Ark UI v5 and Panda CSS v2, with a machine-readable registry, an agent skill, and an MCP server with 7 tools and 4 resources",
+    "uiKitDownloads": "327 npm downloads since 30 Nov"
+  }
+}
