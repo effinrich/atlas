@@ -1,0 +1,306 @@
+{
+  "$schema": "./atlas.schema.json",
+  "atlasVersion": "1.0.0",
+  "updated": "2026-12-02",
+  "owner": {
+    "name": "Rich Tillman",
+    "github": "effinrich",
+    "site": "https://richtillman.xyz"
+  },
+  "subject": {
+    "headline": "Staff Software Engineer, Developer Experience · AI Platform · Design Systems",
+    "yearsExperience": 15,
+    "startups": 5,
+    "location": "Remote, United States",
+    "compAnchorUsd": 237000
+  },
+  "measures": {
+    "rhComponents": {
+      "value": 74,
+      "label": "components",
+      "measuredAt": "2026-11-30",
+      "source": "his own Redesign Health documents"
+    },
+    "freebirdComponents": {
+      "value": 200,
+      "label": "components",
+      "measuredAt": "2026-11-30",
+      "source": "his own Freebird documents"
+    },
+    "pineappleUsers": {
+      "value": "100K+",
+      "label": "users",
+      "measuredAt": "2026-11-30",
+      "source": "his own Pineapple documents"
+    },
+    "devTimeReduction": {
+      "value": 30,
+      "label": "%",
+      "measuredAt": "2026-11-30",
+      "source": "Redesign Health adoption data"
+    },
+    "renderOverheadReduction": {
+      "value": 40,
+      "label": "%",
+      "measuredAt": "2026-11-30",
+      "source": "Pineapple rendering benchmarks"
+    },
+    "npsLift": {
+      "value": 35,
+      "label": "points",
+      "measuredAt": "2026-11-30",
+      "source": "PHC Global NPS report"
+    },
+    "infraCostCut": {
+      "value": 30,
+      "label": "%",
+      "measuredAt": "2026-11-30",
+      "source": "PHC Global infrastructure spend"
+    },
+    "revenueLiftMonthly": {
+      "value": "$400K/mo",
+      "label": "revenue",
+      "measuredAt": "2026-11-30",
+      "source": "FaceCake NARS try-on"
+    },
+    "engineersLed": {
+      "value": "15+",
+      "label": "engineers",
+      "measuredAt": "2026-11-30",
+      "source": "Redesign Health delivery org"
+    },
+    "publishedNpmPackages": {
+      "value": 11,
+      "label": "packages",
+      "measuredAt": "2026-12-02",
+      "source": "npm registry"
+    },
+    "npmDownloads12mo": {
+      "value": 13148,
+      "label": "downloads",
+      "measuredAt": "2026-12-02",
+      "source": "api.npmjs.org/downloads/point/last-year, all eleven packages"
+    },
+    "npmDownloads12moFloor": {
+      "value": "12,700+",
+      "label": "downloads",
+      "measuredAt": "2026-12-02",
+      "source": "the floor the resume quotes; deliberately conservative"
+    },
+    "mcpPairDownloads12mo": {
+      "value": 8176,
+      "label": "downloads",
+      "measuredAt": "2026-12-02",
+      "source": "forgekit-storybook-mcp plus forgekit-figma-mcp"
+    },
+    "forgekitUiComponents": {
+      "value": 84,
+      "label": "components",
+      "measuredAt": "2026-12-02",
+      "source": "public/registry.json in effinrich/forgekit-ui"
+    },
+    "forgekitUiPageBlocks": {
+      "value": 10,
+      "label": "page blocks",
+      "measuredAt": "2026-12-02",
+      "source": "public/block-sources.json and public/registry.json"
+    },
+    "forgekitUiStories": {
+      "value": 93,
+      "label": "stories",
+      "measuredAt": "2026-12-02",
+      "source": "93 *.stories.tsx files in the repo tree"
+    },
+    "forgekitUiMcpTools": {
+      "value": 7,
+      "label": "MCP tools",
+      "measuredAt": "2026-12-02",
+      "source": "scripts/mcp-server.ts tools list"
+    },
+    "forgekitUiMcpResources": {
+      "value": 4,
+      "label": "MCP resources",
+      "measuredAt": "2026-12-02",
+      "source": "scripts/mcp-server.ts resources list"
+    },
+    "forgekitUiDownloads12mo": {
+      "value": 327,
+      "label": "downloads",
+      "measuredAt": "2026-12-02",
+      "source": "api.npmjs.org/downloads/point/last-year/forgekit-ui"
+    },
+    "forgekitUiThemes": {
+      "value": 2,
+      "label": "themes",
+      "measuredAt": "2026-12-02",
+      "source": "Obsidian Dark, Alabaster High-Contrast Light"
+    },
+    "forgekitUiZeroInlineStyles": {
+      "value": true,
+      "label": "enforced",
+      "measuredAt": "2026-12-02",
+      "source": "NoInlineStyle<P> type guard plus an oxlint rule"
+    },
+    "forgekitUiPandaCompiler": {
+      "value": "Rust",
+      "label": "compiler",
+      "measuredAt": "2026-12-02",
+      "source": "@pandacss/compiler 2.6.0, Native Rust binding for the Panda compiler engine"
+    }
+  },
+  "packages": [
+    {
+      "name": "forgekit-storybook-mcp",
+      "version": "1.4.0",
+      "license": "MIT",
+      "downloads12mo": 7821,
+      "role": "MCP server exposing Storybook metadata to agents"
+    },
+    {
+      "name": "forgekit-figma-mcp",
+      "version": "0.1.0",
+      "license": "MIT",
+      "downloads12mo": 355,
+      "role": "MCP server syncing Figma tokens to design systems"
+    },
+    {
+      "name": "forgekit-radix-mcp",
+      "version": "0.1.0",
+      "license": "MIT",
+      "downloads12mo": 391,
+      "role": "MCP server exposing Radix APIs and a11y contracts"
+    },
+    {
+      "name": "forgekit-ui",
+      "version": "0.1.1",
+      "license": "MIT",
+      "downloads12mo": 327,
+      "role": "React component kit on Ark UI v5 and Panda CSS v2"
+    },
+    {
+      "name": "@effinrich/figma-drift",
+      "version": "0.2.2",
+      "license": "MIT",
+      "downloads12mo": 348,
+      "role": "bidirectional drift detection between shipped React and source Figma"
+    },
+    {
+      "name": "@effinrich/nx-storybook",
+      "version": "0.1.0",
+      "license": "MIT",
+      "downloads12mo": 271,
+      "role": "Nx plugin generating Storybook stories"
+    },
+    {
+      "name": "@effinrich/forgekit-storybook-plugin",
+      "version": "2.1.2",
+      "license": "MIT",
+      "downloads12mo": 875,
+      "role": "auto-generates stories and interaction tests"
+    },
+    {
+      "name": "@nx-oxc/nx",
+      "version": "0.0.1",
+      "license": "MIT",
+      "downloads12mo": 1491,
+      "role": "Nx plugin for oxlint and oxfmt"
+    },
+    {
+      "name": "spec-stack",
+      "version": "0.12.3",
+      "license": "MIT",
+      "downloads12mo": 642,
+      "role": "bootstrap CLI for the spec-stack multi-agent harness"
+    },
+    {
+      "name": "@effinrich/ui",
+      "version": "2.0.16",
+      "license": "MIT",
+      "downloads12mo": 477,
+      "role": "design system shipped in 2022"
+    },
+    {
+      "name": "storybook-design-system",
+      "version": "0.1.0",
+      "license": "MIT",
+      "downloads12mo": 150,
+      "role": "first isolated design system, 2021"
+    }
+  ],
+  "repos": [
+    {
+      "name": "forgekit-ui",
+      "url": "https://github.com/effinrich/forgekit-ui",
+      "public": true,
+      "note": "the UI kit, with the registry, the MCP server and the agent skill"
+    },
+    {
+      "name": "feature-based-skill",
+      "url": "https://github.com/effinrich/feature-based-skill",
+      "public": true,
+      "note": "the feature-based-architecture skill"
+    },
+    {
+      "name": "agent-skills",
+      "url": "https://github.com/effinrich/agent-skills",
+      "public": true,
+      "note": "per-project agent workflow files that point at the skills"
+    },
+    {
+      "name": "forgekit-nx-builder",
+      "url": "https://github.com/effinrich/forgekit-nx-builder",
+      "public": true,
+      "note": "MCP server that generates Nx monorepos through a wizard"
+    },
+    {
+      "name": "token-pipeline",
+      "url": "https://github.com/effinrich/token-pipeline",
+      "public": true,
+      "note": "the design-token to typed-API contract"
+    }
+  ],
+  "sites": [
+    {
+      "url": "https://richtillman.xyz",
+      "live": true,
+      "note": "the site"
+    },
+    {
+      "url": "https://richtillman.xyz/design-engineer/",
+      "live": false,
+      "note": "the portfolio page, pending deploy"
+    },
+    {
+      "url": "https://ui.forgekit.cloud",
+      "live": true,
+      "note": "the UI kit documentation site"
+    },
+    {
+      "url": "https://forgekit.cloud",
+      "live": true,
+      "note": "the CLI and MCP hub"
+    },
+    {
+      "url": "https://ghostcraft.app",
+      "live": true,
+      "note": "the AI writing studio"
+    }
+  ],
+  "skills": [
+    {
+      "name": "forgekit-ui",
+      "install": "npx skills add effinrich/forgekit-ui",
+      "note": "teaches an agent the design system, the registry and the zero-inline-style contract"
+    },
+    {
+      "name": "feature-based-architecture",
+      "install": "npx skills add effinrich/feature-based-skill --skill feature-based-architecture -g -a cursor -a claude-code -a codex -a windsurf -y",
+      "note": "the portable architecture skill"
+    }
+  ],
+  "claims": {
+    "public": "no eval client is ever named, on any surface",
+    "ndaSafe": "frontier AI labs",
+    "ndaSafeConfidential": "confidential clients"
+  }
+}
