@@ -25,6 +25,15 @@ export const ATLAS = {
     "downloads12mo": 493,
     "themes": 2
   },
+  "hira": {
+    "name": "Hira",
+    "testFiles": 29,
+    "featureModules": 5,
+    "stack": "Expo, TanStack DB, Firebase, Cloudflare Worker",
+    "offline": "durable offline transactions",
+    "quality": "a CI check that fails the build when a quality gate is loosened",
+    "agents": "architect, implementer, QA"
+  },
   "skills": [
     {
       "name": "forgekit-ui",
