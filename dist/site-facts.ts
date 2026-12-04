@@ -1,14 +1,15 @@
-// GENERATED FROM @effinrich/atlas v1.0.1 (2026-12-03)
+// GENERATED FROM @effinrich/atlas v1.1.0 (2026-12-04)
 // surface: site
 // DO NOT EDIT BY HAND. Run: npm run generate -w @effinrich/atlas
 export const ATLAS = {
-  "version": "1.0.1",
-  "updated": "2026-12-03",
+  "version": "1.1.0",
+  "updated": "2026-12-04",
   "npm": {
     "packages": 11,
     "downloads12mo": 13319,
     "floor": "12,700+",
-    "mcpPair12mo": 8177
+    "mcpPair12mo": 8177,
+    "measuredAt": "2026-12-03"
   },
   "uiKit": {
     "name": "ForgeKit UI",
@@ -41,6 +42,18 @@ export const ATLAS = {
     "offline": "durable offline transactions",
     "quality": "a CI check that fails the build when a quality gate is loosened",
     "agents": "architect, implementer, QA"
+  },
+  "portfolioKit": {
+    "name": "portfolio",
+    "repo": "https://github.com/effinrich/portfolio",
+    "components": 46,
+    "figmaConnectors": 24,
+    "storybookEntries": 88,
+    "storybookStories": 64,
+    "storybookGroups": 24,
+    "stateComponents": 18,
+    "transitionComponents": 18,
+    "animatedComponents": 14
   },
   "skills": [
     {
