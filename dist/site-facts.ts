@@ -25,6 +25,14 @@ export const ATLAS = {
     "downloads12mo": 493,
     "themes": 2
   },
+  "till": {
+    "name": "Till",
+    "url": "https://github.com/effinrich/till-tip-tracker",
+    "stack": "Expo, NativeWind, Supabase, Clerk",
+    "testFiles": 11,
+    "features": "on-device receipt OCR, offline sync with an outbox and a merge policy",
+    "status": "in TestFlight"
+  },
   "hira": {
     "name": "Hira",
     "testFiles": 29,
