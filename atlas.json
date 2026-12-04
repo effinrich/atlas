@@ -1,14 +1,14 @@
 {
   "$schema": "./atlas.schema.json",
-  "atlasVersion": "1.0.0",
-  "updated": "2026-12-02",
+  "atlasVersion": "1.0.1",
+  "updated": "2026-12-03",
   "owner": {
     "name": "Rich Tillman",
     "github": "effinrich",
     "site": "https://richtillman.xyz"
   },
   "subject": {
-    "headline": "Staff Software Engineer, Developer Experience · AI Platform · Design Systems",
+    "headline": "Staff Software Engineer, Developer Experience \u00b7 AI Platform \u00b7 Design Systems",
     "yearsExperience": 15,
     "startups": 5,
     "location": "Remote, United States",
@@ -73,12 +73,13 @@
       "value": 11,
       "label": "packages",
       "measuredAt": "2026-12-02",
-      "source": "npm registry"
+      "source": "npm registry",
+      "word": "eleven"
     },
     "npmDownloads12mo": {
-      "value": 13148,
+      "value": 13319,
       "label": "downloads",
-      "measuredAt": "2026-12-02",
+      "measuredAt": "2026-12-03",
       "source": "api.npmjs.org/downloads/point/last-year, all eleven packages"
     },
     "npmDownloads12moFloor": {
@@ -88,16 +89,16 @@
       "source": "the floor the resume quotes; deliberately conservative"
     },
     "mcpPairDownloads12mo": {
-      "value": 8176,
+      "value": 8177,
       "label": "downloads",
-      "measuredAt": "2026-12-02",
+      "measuredAt": "2026-12-03",
       "source": "forgekit-storybook-mcp plus forgekit-figma-mcp"
     },
     "forgekitUiComponents": {
-      "value": 84,
+      "value": 85,
       "label": "components",
-      "measuredAt": "2026-12-02",
-      "source": "public/registry.json in effinrich/forgekit-ui"
+      "measuredAt": "2026-12-03",
+      "source": "public/registry.json stats.components in the published tarball, counted 2026-12-03"
     },
     "forgekitUiPageBlocks": {
       "value": 10,
@@ -106,10 +107,10 @@
       "source": "public/block-sources.json and public/registry.json"
     },
     "forgekitUiStories": {
-      "value": 93,
+      "value": 95,
       "label": "stories",
-      "measuredAt": "2026-12-02",
-      "source": "93 *.stories.tsx files in the repo tree"
+      "measuredAt": "2026-12-03",
+      "source": "95 *.stories.tsx files in the repo tree, counted 2026-12-03"
     },
     "forgekitUiMcpTools": {
       "value": 7,
@@ -124,10 +125,10 @@
       "source": "scripts/mcp-server.ts resources list"
     },
     "forgekitUiDownloads12mo": {
-      "value": 327,
+      "value": 493,
       "label": "downloads",
-      "measuredAt": "2026-12-02",
-      "source": "api.npmjs.org/downloads/point/last-year/forgekit-ui"
+      "measuredAt": "2026-12-03",
+      "source": "api.npmjs.org/downloads/point/2026-11-30:2026-12-03/forgekit-ui, a closed window"
     },
     "forgekitUiThemes": {
       "value": 2,
@@ -153,7 +154,7 @@
       "name": "forgekit-storybook-mcp",
       "version": "1.4.0",
       "license": "MIT",
-      "downloads12mo": 7821,
+      "downloads12mo": 7822,
       "role": "MCP server exposing Storybook metadata to agents"
     },
     {
@@ -167,21 +168,21 @@
       "name": "forgekit-radix-mcp",
       "version": "0.1.0",
       "license": "MIT",
-      "downloads12mo": 391,
+      "downloads12mo": 392,
       "role": "MCP server exposing Radix APIs and a11y contracts"
     },
     {
       "name": "forgekit-ui",
-      "version": "0.1.1",
+      "version": "0.1.5",
       "license": "MIT",
-      "downloads12mo": 327,
-      "role": "React component kit on Ark UI v5 and Panda CSS v2"
+      "downloads12mo": 493,
+      "role": "React component kit on Ark UI v5 and Panda CSS v2, prop-driven API since 2026-12-03"
     },
     {
       "name": "@effinrich/figma-drift",
       "version": "0.2.2",
       "license": "MIT",
-      "downloads12mo": 348,
+      "downloads12mo": 349,
       "role": "bidirectional drift detection between shipped React and source Figma"
     },
     {
@@ -202,28 +203,28 @@
       "name": "@nx-oxc/nx",
       "version": "0.0.1",
       "license": "MIT",
-      "downloads12mo": 1491,
+      "downloads12mo": 1492,
       "role": "Nx plugin for oxlint and oxfmt"
     },
     {
       "name": "spec-stack",
       "version": "0.12.3",
       "license": "MIT",
-      "downloads12mo": 642,
+      "downloads12mo": 644,
       "role": "bootstrap CLI for the spec-stack multi-agent harness"
     },
     {
       "name": "@effinrich/ui",
       "version": "2.0.16",
       "license": "MIT",
-      "downloads12mo": 477,
+      "downloads12mo": 475,
       "role": "design system shipped in 2022"
     },
     {
       "name": "storybook-design-system",
       "version": "0.1.0",
       "license": "MIT",
-      "downloads12mo": 150,
+      "downloads12mo": 151,
       "role": "first isolated design system, 2021"
     }
   ],
