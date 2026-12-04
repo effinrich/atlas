@@ -3,11 +3,32 @@ name: Publish
 on:
   workflow_dispatch:
   push:
+    branches:
+      - main
     tags:
       - "v*"
 
 jobs:
+  # The drift gate. It fails when a consumer surface no longer matches what the
+  # generator produces. It runs on every push to main, so the failure shows up
+  # where the change was made rather than at the next release.
+  drift:
+    name: Every consumer matches the atlas
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - run: npm ci
+      - run: npm run generate
+      - run: npm run check
+
+  # The publish does not wait on the drift gate. The atlas is the source, so
+  # publishing it is right even when a consumer has not moved yet, and the
+  # consumer is the thing that needs fixing.
   publish:
+    if: startsWith(github.ref, 'refs/tags/v')
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -17,8 +38,6 @@ jobs:
           registry-url: "https://registry.npmjs.org"
       - run: npm ci
       - run: npm run generate
-      - run: npm run check
-        continue-on-error: true
       - run: npm publish --access public
         env:
           NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
