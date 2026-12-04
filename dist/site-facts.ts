@@ -1,28 +1,28 @@
-// GENERATED FROM @effinrich/atlas v1.0.0 (2026-12-02)
-surface: site
-DO NOT EDIT BY HAND. Run: npm run generate -w @effinrich/atlas
+// GENERATED FROM @effinrich/atlas v1.0.1 (2026-12-03)
+// surface: site
+// DO NOT EDIT BY HAND. Run: npm run generate -w @effinrich/atlas
 export const ATLAS = {
-  "version": "1.0.0",
-  "updated": "2026-12-02",
+  "version": "1.0.1",
+  "updated": "2026-12-03",
   "npm": {
     "packages": 11,
-    "downloads12mo": 13148,
+    "downloads12mo": 13319,
     "floor": "12,700+",
-    "mcpPair12mo": 8176
+    "mcpPair12mo": 8177
   },
   "uiKit": {
     "name": "ForgeKit UI",
     "url": "https://ui.forgekit.cloud",
     "repo": "https://github.com/effinrich/forgekit-ui",
     "npm": "https://www.npmjs.com/package/forgekit-ui",
-    "version": "0.1.1",
+    "version": "0.1.5",
     "license": "MIT",
-    "components": 84,
+    "components": 85,
     "pageBlocks": 10,
-    "stories": 93,
+    "stories": 95,
     "mcpTools": 7,
     "mcpResources": 4,
-    "downloads12mo": 327,
+    "downloads12mo": 493,
     "themes": 2
   },
   "skills": [
@@ -69,7 +69,7 @@ export const ATLAS = {
       "name": "forgekit-storybook-mcp",
       "version": "1.4.0",
       "license": "MIT",
-      "downloads12mo": 7821,
+      "downloads12mo": 7822,
       "role": "MCP server exposing Storybook metadata to agents"
     },
     {
@@ -83,21 +83,21 @@ export const ATLAS = {
       "name": "forgekit-radix-mcp",
       "version": "0.1.0",
       "license": "MIT",
-      "downloads12mo": 391,
+      "downloads12mo": 392,
       "role": "MCP server exposing Radix APIs and a11y contracts"
     },
     {
       "name": "forgekit-ui",
-      "version": "0.1.1",
+      "version": "0.1.5",
       "license": "MIT",
-      "downloads12mo": 327,
-      "role": "React component kit on Ark UI v5 and Panda CSS v2"
+      "downloads12mo": 493,
+      "role": "React component kit on Ark UI v5 and Panda CSS v2, prop-driven API since 2026-12-03"
     },
     {
       "name": "@effinrich/figma-drift",
       "version": "0.2.2",
       "license": "MIT",
-      "downloads12mo": 348,
+      "downloads12mo": 349,
       "role": "bidirectional drift detection between shipped React and source Figma"
     },
     {
@@ -118,28 +118,28 @@ export const ATLAS = {
       "name": "@nx-oxc/nx",
       "version": "0.0.1",
       "license": "MIT",
-      "downloads12mo": 1491,
+      "downloads12mo": 1492,
       "role": "Nx plugin for oxlint and oxfmt"
     },
     {
       "name": "spec-stack",
       "version": "0.12.3",
       "license": "MIT",
-      "downloads12mo": 642,
+      "downloads12mo": 644,
       "role": "bootstrap CLI for the spec-stack multi-agent harness"
     },
     {
       "name": "@effinrich/ui",
       "version": "2.0.16",
       "license": "MIT",
-      "downloads12mo": 477,
+      "downloads12mo": 475,
       "role": "design system shipped in 2022"
     },
     {
       "name": "storybook-design-system",
       "version": "0.1.0",
       "license": "MIT",
-      "downloads12mo": 150,
+      "downloads12mo": 151,
       "role": "first isolated design system, 2021"
     }
   ]
