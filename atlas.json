@@ -159,6 +159,18 @@
       "label": "feature modules",
       "measuredAt": "2026-12-03",
       "source": "src/features: braindump, focus, stats, tasks, unstick"
+    },
+    "tillTestFiles": {
+      "value": 11,
+      "label": "test files",
+      "measuredAt": "2026-12-03",
+      "source": "counted in the public repo effinrich/till-tip-tracker"
+    },
+    "hiraShipping": {
+      "value": "TestFlight",
+      "label": "distribution",
+      "measuredAt": "2026-12-03",
+      "source": "Rich: another iOS app in TestFlight today"
     }
   },
   "packages": [
