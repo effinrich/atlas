@@ -147,6 +147,18 @@
       "label": "compiler",
       "measuredAt": "2026-12-02",
       "source": "@pandacss/compiler 2.6.0, Native Rust binding for the Panda compiler engine"
+    },
+    "hiraTestFiles": {
+      "value": 29,
+      "label": "test files",
+      "measuredAt": "2026-12-03",
+      "source": "counted in the repo tree of effinrich/hirameki-expo, private"
+    },
+    "hiraFeatureModules": {
+      "value": 5,
+      "label": "feature modules",
+      "measuredAt": "2026-12-03",
+      "source": "src/features: braindump, focus, stats, tasks, unstick"
     }
   },
   "packages": [
