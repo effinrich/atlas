@@ -63,23 +63,29 @@
       "measuredAt": "2026-11-30",
       "source": "FaceCake NARS try-on"
     },
-    "designSystemsYears": {
-      "value": 10,
-      "label": "years",
+    "reactStartYear": {
+      "value": 2016,
+      "label": "year",
       "measuredAt": "2026-12-07",
-      "source": "Freebird, Sep 2016 to present; Rich confirmed design-system work started in 2016"
+      "source": "Rich: React, Storybook and design systems from 2016"
     },
-    "reactYears": {
-      "value": 10,
-      "label": "years",
+    "storybookStartYear": {
+      "value": 2016,
+      "label": "year",
       "measuredAt": "2026-12-07",
-      "source": "the earliest production React on his resume is the Freebird UI library, Sep 2016; React was released in 2013, so fifteen years is impossible"
+      "source": "Rich: React, Storybook and design systems from 2016"
     },
-    "nxYears": {
-      "value": 5,
-      "label": "years",
+    "designSystemsStartYear": {
+      "value": 2016,
+      "label": "year",
       "measuredAt": "2026-12-07",
-      "source": "the first Nx monorepo on his resume is PHC Global, Jul 2021; Nx was released in 2018, so fifteen years is impossible"
+      "source": "Rich: React, Storybook and design systems from 2016"
+    },
+    "nxStartYear": {
+      "value": 2020,
+      "label": "year",
+      "measuredAt": "2026-12-07",
+      "source": "Rich: Nx from 2020"
     },
     "engineersLed": {
       "value": "15+",
