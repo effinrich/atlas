@@ -85,7 +85,13 @@
       "value": 2020,
       "label": "year",
       "measuredAt": "2026-12-07",
-      "source": "Rich, in conversation, 2026-12-07: Nx started in 2020"
+      "source": "Rich, in conversation, 2026-12-07: he started trying Nx himself in 2019, and the first job that used it was EPCVIP around February 2020. The 2019 self-teaching is not claimed on any surface, so the start year is 2020."
+    },
+    "pavedPathsStartYear": {
+      "value": 2020,
+      "label": "year",
+      "measuredAt": "2026-12-07",
+      "source": "Rich, in conversation, 2026-12-07: platform and developer-experience work started with Nx in 2020"
     },
     "engineersLed": {
       "value": "15+",
@@ -256,6 +262,12 @@
       "measuredAt": "2026-12-03",
       "source": "src/features: braindump, focus, stats, tasks, unstick"
     },
+    "tillLineCoverage": {
+      "value": 74.55,
+      "label": "% line coverage",
+      "measuredAt": "2026-12-07",
+      "source": "vitest run --coverage on effinrich/till-tip-tracker at 84b7df5: 12 test files, 66 tests passing, 74.55% lines, 70.3% statements, 64.34% branches"
+    },
     "tillTestFiles": {
       "value": 11,
       "label": "test files",
@@ -352,8 +364,8 @@
     "source": "the role dates printed on the resume; the start years for React, Storybook, design systems and Nx are Rich's own answer, given in conversation on 2026-12-07",
     "roles": [
       { "org": "FaceCake", "title": "Lead Web Developer", "start": "2010-10", "end": "2016-09" },
-      { "org": "Freebird", "title": "Lead Frontend Engineer, Design Systems", "start": "2016-09", "end": "2021-01" },
-      { "org": "EPCVIP", "title": "Contract Frontend Architect & Tech Lead", "start": "2021-01", "end": "2021-07", "note": "part-time engagement" },
+      { "org": "Freebird", "title": "Lead Frontend Engineer, Design Systems", "start": "2016-09", "end": "2020-01" },
+      { "org": "EPCVIP", "title": "Contract Frontend Architect & Tech Lead", "start": "2020-02", "end": "2020-07" },
       { "org": "PHC Global", "title": "Founding Frontend Engineer", "start": "2021-07", "end": "2022-01" },
       { "org": "Pineapple", "title": "Senior Frontend Engineer & Tech Lead", "start": "2022-01", "end": "2022-07" },
       { "org": "Redesign Health", "title": "Staff Frontend Engineer & Tech Lead to Engineering Director", "start": "2022-07", "end": "2024-04" },
