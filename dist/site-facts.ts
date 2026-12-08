@@ -1,8 +1,8 @@
-// GENERATED FROM @effinrich/atlas v1.2.0 (2026-12-07)
+// GENERATED FROM @effinrich/atlas v1.3.0 (2026-12-07)
 // surface: site
 // DO NOT EDIT BY HAND. Run: npm run generate -w @effinrich/atlas
 export const ATLAS = {
-  "version": "1.2.0",
+  "version": "1.3.0",
   "updated": "2026-12-07",
   "npm": {
     "packages": 11,
