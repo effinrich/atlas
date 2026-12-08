@@ -367,6 +367,7 @@
       { "org": "Freebird", "title": "Lead Frontend Engineer, Design Systems", "start": "2016-09", "end": "2020-01" },
       { "org": "EPCVIP", "title": "Contract Frontend Architect & Tech Lead", "start": "2020-01", "end": "2020-07" },
       { "org": "PHC Global", "title": "Founding Frontend Engineer", "start": "2021-07", "end": "2022-01" },
+      { "org": "Verizon Business", "title": "Greenfield Engineer", "start": "2021-02", "end": "2021-06", "note": "experimental platforms division built around the BlueJeans acquisition; the months come from the Feb-Jun 2021 gap recorded in RESUME_NOTES.md, not from Rich" },
       { "org": "Pineapple", "title": "Senior Frontend Engineer & Tech Lead", "start": "2022-01", "end": "2022-07" },
       { "org": "Redesign Health", "title": "Staff Frontend Engineer & Tech Lead to Engineering Director", "start": "2022-07", "end": "2024-04" },
       { "org": "ForgeKit", "title": "Founding Engineer (Independent)", "start": "2024-06", "end": null },
