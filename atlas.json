@@ -365,7 +365,7 @@
     "roles": [
       { "org": "FaceCake", "title": "Lead Web Developer", "start": "2010-10", "end": "2016-09" },
       { "org": "Freebird", "title": "Lead Frontend Engineer, Design Systems", "start": "2016-09", "end": "2020-01" },
-      { "org": "EPCVIP", "title": "Contract Frontend Architect & Tech Lead", "start": "2020-02", "end": "2020-07" },
+      { "org": "EPCVIP", "title": "Contract Frontend Architect & Tech Lead", "start": "2020-01", "end": "2020-07" },
       { "org": "PHC Global", "title": "Founding Frontend Engineer", "start": "2021-07", "end": "2022-01" },
       { "org": "Pineapple", "title": "Senior Frontend Engineer & Tech Lead", "start": "2022-01", "end": "2022-07" },
       { "org": "Redesign Health", "title": "Staff Frontend Engineer & Tech Lead to Engineering Director", "start": "2022-07", "end": "2024-04" },
