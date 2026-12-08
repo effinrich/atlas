@@ -1,6 +1,6 @@
 {
   "$schema": "./atlas.schema.json",
-  "atlasVersion": "1.2.0",
+  "atlasVersion": "1.3.0",
   "updated": "2026-12-07",
   "owner": {
     "name": "Rich Tillman",
@@ -67,25 +67,25 @@
       "value": 2016,
       "label": "year",
       "measuredAt": "2026-12-07",
-      "source": "Rich: React, Storybook and design systems from 2016"
+      "source": "Rich, in conversation, 2026-12-07: React, Storybook and design systems from 2016"
     },
     "storybookStartYear": {
       "value": 2016,
       "label": "year",
       "measuredAt": "2026-12-07",
-      "source": "Rich: React, Storybook and design systems from 2016"
+      "source": "Rich, in conversation, 2026-12-07: React, Storybook and design systems from 2016"
     },
     "designSystemsStartYear": {
       "value": 2016,
       "label": "year",
       "measuredAt": "2026-12-07",
-      "source": "Rich: React, Storybook and design systems from 2016"
+      "source": "Rich, in conversation, 2026-12-07: React, Storybook and design systems from 2016"
     },
     "nxStartYear": {
       "value": 2020,
       "label": "year",
       "measuredAt": "2026-12-07",
-      "source": "Rich: Nx from 2020"
+      "source": "Rich, in conversation, 2026-12-07: Nx started in 2020"
     },
     "engineersLed": {
       "value": "15+",
@@ -348,6 +348,19 @@
       "role": "first isolated design system, 2021"
     }
   ],
+  "timeline": {
+    "source": "the role dates printed on the resume; the start years for React, Storybook, design systems and Nx are Rich's own answer, given in conversation on 2026-12-07",
+    "roles": [
+      { "org": "FaceCake", "title": "Lead Web Developer", "start": "2010-10", "end": "2016-09" },
+      { "org": "Freebird", "title": "Lead Frontend Engineer, Design Systems", "start": "2016-09", "end": "2021-01" },
+      { "org": "EPCVIP", "title": "Contract Frontend Architect & Tech Lead", "start": "2021-01", "end": "2021-07", "note": "part-time engagement" },
+      { "org": "PHC Global", "title": "Founding Frontend Engineer", "start": "2021-07", "end": "2022-01" },
+      { "org": "Pineapple", "title": "Senior Frontend Engineer & Tech Lead", "start": "2022-01", "end": "2022-07" },
+      { "org": "Redesign Health", "title": "Staff Frontend Engineer & Tech Lead to Engineering Director", "start": "2022-07", "end": "2024-04" },
+      { "org": "ForgeKit", "title": "Founding Engineer (Independent)", "start": "2024-06", "end": null },
+      { "org": "Independent contract", "title": "Contract Engineer, AI Platform", "start": "2025-11", "end": null }
+    ]
+  },
   "repos": [
     {
       "name": "portfolio",
