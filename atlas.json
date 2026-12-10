@@ -1,6 +1,6 @@
 {
   "$schema": "./atlas.schema.json",
-  "atlasVersion": "1.4.0",
+  "atlasVersion": "1.5.0",
   "updated": "2026-12-10",
   "owner": {
     "name": "Rich Tillman",
@@ -131,10 +131,10 @@
       "source": "api.npmjs.org/downloads/point/last-year, all eleven packages, window 2025-12-10 to 2026-12-09"
     },
     "npmDownloads12moFloor": {
-      "value": "12,700+",
+      "value": "14,504+",
       "label": "downloads",
-      "measuredAt": "2026-12-02",
-      "source": "the floor the resume quotes; deliberately conservative"
+      "measuredAt": "2026-12-10",
+      "source": "the floor the resume quotes, raised to the 2026-12-10 measurement of 14,504 across eleven packages (window 2025-12-10 to 2026-12-09). Rich wrote 14,504+ into the resume himself on 2026-12-10."
     },
     "mcpPairDownloads12mo": {
       "value": 8313,
@@ -408,15 +408,16 @@
       },
       {
         "org": "ForgeKit",
-        "title": "Founding Engineer (Independent)",
+        "title": "Founding Engineer",
         "start": "2024-06",
         "end": null
       },
       {
-        "org": "Independent contract",
-        "title": "Contract Engineer, AI Platform",
+        "org": "",
+        "title": "Senior Software Engineer, AI Platform",
         "start": "2025-11",
-        "end": null
+        "end": null,
+        "note": "No company line is printed: Rich removed the words independent and contract from the resume on 2026-12-10. The role is matched to this entry by title, not by org."
       }
     ]
   },
