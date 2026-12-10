@@ -1,14 +1,14 @@
 {
   "$schema": "./atlas.schema.json",
-  "atlasVersion": "1.3.0",
-  "updated": "2026-12-07",
+  "atlasVersion": "1.4.0",
+  "updated": "2026-12-10",
   "owner": {
     "name": "Rich Tillman",
     "github": "effinrich",
     "site": "https://richtillman.xyz"
   },
   "subject": {
-    "headline": "Staff Software Engineer, Developer Experience \u00b7 AI Platform \u00b7 Design Systems",
+    "headline": "Staff Software Engineer, Developer Experience · AI Platform · Design Systems",
     "yearsExperience": 15,
     "startups": 5,
     "location": "Remote, United States",
@@ -125,10 +125,10 @@
       "word": "eleven"
     },
     "npmDownloads12mo": {
-      "value": 13319,
+      "value": 14504,
       "label": "downloads",
-      "measuredAt": "2026-12-03",
-      "source": "api.npmjs.org/downloads/point/last-year, all eleven packages"
+      "measuredAt": "2026-12-10",
+      "source": "api.npmjs.org/downloads/point/last-year, all eleven packages, window 2025-12-10 to 2026-12-09"
     },
     "npmDownloads12moFloor": {
       "value": "12,700+",
@@ -137,10 +137,10 @@
       "source": "the floor the resume quotes; deliberately conservative"
     },
     "mcpPairDownloads12mo": {
-      "value": 8177,
+      "value": 8313,
       "label": "downloads",
-      "measuredAt": "2026-12-03",
-      "source": "forgekit-storybook-mcp plus forgekit-figma-mcp"
+      "measuredAt": "2026-12-10",
+      "source": "forgekit-storybook-mcp plus forgekit-figma-mcp, window 2025-12-10 to 2026-12-09"
     },
     "forgekitUiComponents": {
       "value": 85,
@@ -173,10 +173,10 @@
       "source": "scripts/mcp-server.ts resources list"
     },
     "forgekitUiDownloads12mo": {
-      "value": 493,
+      "value": 1291,
       "label": "downloads",
-      "measuredAt": "2026-12-03",
-      "source": "api.npmjs.org/downloads/point/2026-11-30:2026-12-03/forgekit-ui, a closed window"
+      "measuredAt": "2026-12-10",
+      "source": "api.npmjs.org/downloads/point/last-year/forgekit-ui. The kit was published 30 Nov 2026, so its last-year window is its lifetime."
     },
     "forgekitUiThemes": {
       "value": 2,
@@ -286,92 +286,138 @@
       "name": "forgekit-storybook-mcp",
       "version": "1.4.0",
       "license": "MIT",
-      "downloads12mo": 7822,
+      "downloads12mo": 7944,
       "role": "MCP server exposing Storybook metadata to agents"
     },
     {
       "name": "forgekit-figma-mcp",
       "version": "0.1.0",
       "license": "MIT",
-      "downloads12mo": 355,
+      "downloads12mo": 369,
       "role": "MCP server syncing Figma tokens to design systems"
     },
     {
       "name": "forgekit-radix-mcp",
       "version": "0.1.0",
       "license": "MIT",
-      "downloads12mo": 392,
+      "downloads12mo": 407,
       "role": "MCP server exposing Radix APIs and a11y contracts"
     },
     {
       "name": "forgekit-ui",
       "version": "0.1.5",
       "license": "MIT",
-      "downloads12mo": 493,
+      "downloads12mo": 1291,
       "role": "React component kit on Ark UI v5 and Panda CSS v2, prop-driven API since 2026-12-03"
     },
     {
       "name": "@effinrich/figma-drift",
       "version": "0.2.2",
       "license": "MIT",
-      "downloads12mo": 349,
+      "downloads12mo": 375,
       "role": "bidirectional drift detection between shipped React and source Figma"
     },
     {
       "name": "@effinrich/nx-storybook",
       "version": "0.1.0",
       "license": "MIT",
-      "downloads12mo": 271,
+      "downloads12mo": 283,
       "role": "Nx plugin generating Storybook stories"
     },
     {
       "name": "@effinrich/forgekit-storybook-plugin",
       "version": "2.1.2",
       "license": "MIT",
-      "downloads12mo": 875,
+      "downloads12mo": 897,
       "role": "auto-generates stories and interaction tests"
     },
     {
       "name": "@nx-oxc/nx",
       "version": "0.0.1",
       "license": "MIT",
-      "downloads12mo": 1492,
+      "downloads12mo": 1622,
       "role": "Nx plugin for oxlint and oxfmt"
     },
     {
       "name": "spec-stack",
       "version": "0.12.3",
       "license": "MIT",
-      "downloads12mo": 644,
+      "downloads12mo": 678,
       "role": "bootstrap CLI for the spec-stack multi-agent harness"
     },
     {
       "name": "@effinrich/ui",
       "version": "2.0.16",
       "license": "MIT",
-      "downloads12mo": 475,
+      "downloads12mo": 477,
       "role": "design system shipped in 2022"
     },
     {
       "name": "storybook-design-system",
       "version": "0.1.0",
       "license": "MIT",
-      "downloads12mo": 151,
+      "downloads12mo": 161,
       "role": "first isolated design system, 2021"
     }
   ],
   "timeline": {
     "source": "the role dates printed on the resume; the start years for React, Storybook, design systems and Nx are Rich's own answer, given in conversation on 2026-12-07",
     "roles": [
-      { "org": "FaceCake", "title": "Lead Web Developer", "start": "2010-10", "end": "2016-09" },
-      { "org": "Freebird", "title": "Lead Frontend Engineer, Design Systems", "start": "2016-09", "end": "2020-01" },
-      { "org": "EPCVIP", "title": "Contract Frontend Architect & Tech Lead", "start": "2020-01", "end": "2020-07" },
-      { "org": "PHC Global", "title": "Founding Frontend Engineer", "start": "2021-07", "end": "2022-01" },
-      { "org": "Verizon Business", "title": "Greenfield Engineer", "start": "2021-02", "end": "2021-06", "note": "experimental platforms division built around the BlueJeans acquisition; the months come from the Feb-Jun 2021 gap recorded in RESUME_NOTES.md, not from Rich" },
-      { "org": "Pineapple", "title": "Senior Frontend Engineer & Tech Lead", "start": "2022-01", "end": "2022-07" },
-      { "org": "Redesign Health", "title": "Staff Frontend Engineer & Tech Lead to Engineering Director", "start": "2022-07", "end": "2024-04" },
-      { "org": "ForgeKit", "title": "Founding Engineer (Independent)", "start": "2024-06", "end": null },
-      { "org": "Independent contract", "title": "Contract Engineer, AI Platform", "start": "2025-11", "end": null }
+      {
+        "org": "FaceCake",
+        "title": "Lead Web Developer",
+        "start": "2010-10",
+        "end": "2016-09"
+      },
+      {
+        "org": "Freebird",
+        "title": "Lead Frontend Engineer, Design Systems",
+        "start": "2016-09",
+        "end": "2020-01"
+      },
+      {
+        "org": "EPCVIP",
+        "title": "Contract Frontend Architect & Tech Lead",
+        "start": "2020-01",
+        "end": "2020-07"
+      },
+      {
+        "org": "PHC Global",
+        "title": "Founding Frontend Engineer",
+        "start": "2021-07",
+        "end": "2022-01"
+      },
+      {
+        "org": "Verizon Business",
+        "title": "Greenfield Engineer",
+        "start": "2021",
+        "end": "2021",
+        "note": "experimental platforms division built around the BlueJeans acquisition. Only the year is recorded. The Feb-Jun 2021 months in RESUME_NOTES.md are the shape of the gap Verizon fills, so they are not independent evidence of when he worked there, and they are not claimed."
+      },
+      {
+        "org": "Pineapple",
+        "title": "Senior Frontend Engineer & Tech Lead",
+        "start": "2022-01",
+        "end": "2022-07"
+      },
+      {
+        "org": "Redesign Health",
+        "title": "Staff Frontend Engineer & Tech Lead to Engineering Director",
+        "start": "2022-07",
+        "end": "2024-04"
+      },
+      {
+        "org": "ForgeKit",
+        "title": "Founding Engineer (Independent)",
+        "start": "2024-06",
+        "end": null
+      },
+      {
+        "org": "Independent contract",
+        "title": "Contract Engineer, AI Platform",
+        "start": "2025-11",
+        "end": null
+      }
     ]
   },
   "repos": [
