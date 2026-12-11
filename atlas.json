@@ -1,6 +1,6 @@
 {
   "$schema": "./atlas.schema.json",
-  "atlasVersion": "1.5.0",
+  "atlasVersion": "1.5.1",
   "updated": "2026-12-10",
   "owner": {
     "name": "Rich Tillman",
@@ -377,7 +377,7 @@
       },
       {
         "org": "EPCVIP",
-        "title": "Contract Frontend Architect & Tech Lead",
+        "title": "Frontend Architect & Tech Lead",
         "start": "2020-01",
         "end": "2020-07"
       },
