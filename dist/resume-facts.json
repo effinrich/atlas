@@ -1,6 +1,6 @@
 {
-  "version": "1.5.1",
-  "updated": "2026-12-10",
+  "version": "1.5.2",
+  "updated": "2026-12-13",
   "values": {
     "rhComponents": "74",
     "freebirdComponents": "200",
@@ -15,10 +15,10 @@
     "npmDownloadsFloor": "14,504+",
     "uiKitComponents": "85",
     "uiKitPageBlocks": "10",
-    "uiKitStories": "95",
+    "uiKitStories": "96",
     "uiKitMcpTools": "7",
     "uiKitMcpResources": "4",
-    "uiKitVersion": "0.1.5"
+    "uiKitVersion": "0.2.0"
   },
   "strings": {
     "publishedPackagesLower": "eleven",

@@ -1,7 +1,7 @@
 {
   "$schema": "./atlas.schema.json",
-  "atlasVersion": "1.5.1",
-  "updated": "2026-12-10",
+  "atlasVersion": "1.5.2",
+  "updated": "2026-12-13",
   "owner": {
     "name": "Rich Tillman",
     "github": "effinrich",
@@ -155,10 +155,10 @@
       "source": "public/block-sources.json and public/registry.json"
     },
     "forgekitUiStories": {
-      "value": 95,
+      "value": 96,
       "label": "stories",
-      "measuredAt": "2026-12-03",
-      "source": "95 *.stories.tsx files in the repo tree, counted 2026-12-03"
+      "measuredAt": "2026-12-13",
+      "source": "96 *.stories.tsx files in the repo tree of effinrich/forgekit-ui at main, counted 2026-12-13 (493 files, tree not truncated)"
     },
     "forgekitUiMcpTools": {
       "value": 7,
@@ -305,10 +305,10 @@
     },
     {
       "name": "forgekit-ui",
-      "version": "0.1.5",
+      "version": "0.2.0",
       "license": "MIT",
       "downloads12mo": 1291,
-      "role": "React component kit on Ark UI v5 and Panda CSS v2, prop-driven API since 2026-12-03"
+      "role": "React component kit on Ark UI v5 and Panda CSS v2, prop-driven API"
     },
     {
       "name": "@effinrich/figma-drift",

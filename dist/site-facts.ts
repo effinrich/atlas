@@ -1,9 +1,9 @@
-// GENERATED FROM @effinrich/atlas v1.5.1 (2026-12-10)
+// GENERATED FROM @effinrich/atlas v1.5.2 (2026-12-13)
 // surface: site
 // DO NOT EDIT BY HAND. Run: npm run generate -w @effinrich/atlas
 export const ATLAS = {
-  "version": "1.5.1",
-  "updated": "2026-12-10",
+  "version": "1.5.2",
+  "updated": "2026-12-13",
   "npm": {
     "packages": 11,
     "downloads12mo": 14504,
@@ -16,11 +16,11 @@ export const ATLAS = {
     "url": "https://ui.forgekit.cloud",
     "repo": "https://github.com/effinrich/forgekit-ui",
     "npm": "https://www.npmjs.com/package/forgekit-ui",
-    "version": "0.1.5",
+    "version": "0.2.0",
     "license": "MIT",
     "components": 85,
     "pageBlocks": 10,
-    "stories": 95,
+    "stories": 96,
     "mcpTools": 7,
     "mcpResources": 4,
     "downloads12mo": 1291,
@@ -118,10 +118,10 @@ export const ATLAS = {
     },
     {
       "name": "forgekit-ui",
-      "version": "0.1.5",
+      "version": "0.2.0",
       "license": "MIT",
       "downloads12mo": 1291,
-      "role": "React component kit on Ark UI v5 and Panda CSS v2, prop-driven API since 2026-12-03"
+      "role": "React component kit on Ark UI v5 and Panda CSS v2, prop-driven API"
     },
     {
       "name": "@effinrich/figma-drift",
