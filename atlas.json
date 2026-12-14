@@ -1,6 +1,6 @@
 {
   "$schema": "./atlas.schema.json",
-  "atlasVersion": "1.5.2",
+  "atlasVersion": "1.5.3",
   "updated": "2026-12-13",
   "owner": {
     "name": "Rich Tillman",
@@ -390,9 +390,9 @@
       {
         "org": "Verizon Business",
         "title": "Greenfield Engineer",
-        "start": "2021",
-        "end": "2021",
-        "note": "experimental platforms division built around the BlueJeans acquisition. Only the year is recorded. The Feb-Jun 2021 months in RESUME_NOTES.md are the shape of the gap Verizon fills, so they are not independent evidence of when he worked there, and they are not claimed."
+        "start": "2021-02",
+        "end": "2021-06",
+        "note": "Rich confirmed on 2026-12-14 that this role is the Feb to Jun 2021 gap. The work was a WebRTC video platform for a large university in the Northeast, built with Next.js, MobX and the BlueJeans SDK."
       },
       {
         "org": "Pineapple",
