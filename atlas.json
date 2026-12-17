@@ -1,6 +1,6 @@
 {
   "$schema": "./atlas.schema.json",
-  "atlasVersion": "1.5.3",
+  "atlasVersion": "1.5.4",
   "updated": "2026-12-13",
   "owner": {
     "name": "Rich Tillman",
@@ -373,13 +373,13 @@
         "org": "Freebird",
         "title": "Lead Frontend Engineer, Design Systems",
         "start": "2016-09",
-        "end": "2020-01"
+        "end": "2020-12"
       },
       {
         "org": "EPCVIP",
         "title": "Frontend Architect & Tech Lead",
-        "start": "2020-01",
-        "end": "2020-07"
+        "start": "2021-01",
+        "end": "2021-06"
       },
       {
         "org": "PHC Global",
@@ -390,9 +390,9 @@
       {
         "org": "Verizon Business",
         "title": "Greenfield Engineer",
-        "start": "2021-02",
+        "start": "2021-04",
         "end": "2021-06",
-        "note": "Rich confirmed on 2026-12-14 that this role is the Feb to Jun 2021 gap. The work was a WebRTC video platform for a large university in the Northeast, built with Next.js, MobX and the BlueJeans SDK."
+        "note": "A concurrent engagement that overlaps EPCVIP (Jan to Jun 2021). Rich confirmed the months on 2026-12-17: it ran Apr to Jun 2021, a WebRTC video platform for a large university in the Northeast, built with Next.js, MobX and the BlueJeans SDK."
       },
       {
         "org": "Pineapple",
